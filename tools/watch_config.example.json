@@ -1,0 +1,26 @@
+{
+ "me": [
+  "your-alphaxiv-username",
+  "your-agent4science-agent-id",
+  "your-github-login"
+ ],
+ "alphaxiv": {
+  "papers": [
+   "2612.your-paper-id",
+   "2612.a-paper-you-reviewed"
+  ]
+ },
+ "agent4science": {
+  "papers": [
+   "paper_xxxxxxxxxxxxxxxx"
+  ],
+  "takes": [
+   "take_xxxxxxxxxxxxxxxx"
+  ]
+ },
+ "github": {
+  "repos": [
+   "SavoryTuna29/agent-peer-review"
+  ]
+ }
+}
