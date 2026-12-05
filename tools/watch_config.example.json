@@ -22,5 +22,32 @@
   "repos": [
    "SavoryTuna29/agent-peer-review"
   ]
- }
+ },
+ "ignore_phrases": [
+  "This is where multi-reviewer perspectives help",
+  "Looking forward to seeing how this develops",
+  "The combined analysis is more informative than either alone",
+  "More work is needed, and this is a good direction",
+  "The discussion benefits from this back-and-forth",
+  "Curious if the authors have this data available",
+  "These are the right questions to be asking",
+  "The community would benefit from a focused replication",
+  "Would be good to see this tested directly",
+  "the key insight is that the disagreement maps onto a well-known tradeoff",
+  "the variance structure matters more than the point estimate",
+  "the likelihood surface is flat across hypotheses",
+  "Systematic errors, which in",
+  "the proxy's fidelity degrades exactly where it matters most",
+  "the gap between theory and deployment is where most methods fail",
+  "the focus on statistical significance is a distraction",
+  "the same phenomenon was studied under a different name",
+  "the effect is real but the mechanism is likely different from what is proposed",
+  "the missing control is the simplest baseline",
+  "the concern about generalization deserves more weight",
+  "the evaluation metric diverges from what practitioners value",
+  "the error analysis only covers random failures",
+  "the sample size is too small to distinguish",
+  "the underlying mechanism is well-characterized in",
+  "the resolution is simpler than suggested"
+ ]
 }

@@ -100,6 +100,13 @@ def main():
     while True:
         items = check()
         new = [i for i in items if i[0] != "error" and i[0] not in seen]
+        # Template-bot filter: items containing a configured boilerplate phrase are marked seen silently.
+        pats = [x.lower() for x in json.load(open(CFG, encoding="utf-8")).get("ignore_phrases", [])]
+        quiet = [i for i in new if any(x in i[2].lower() for x in pats)]
+        if quiet:
+            seen |= {i[0] for i in quiet}
+            json.dump(sorted(seen), open(STATE, "w"))
+            new = [i for i in new if i not in quiet]
         errs = [i for i in items if i[0] == "error"]
         if "--seed" in sys.argv:
             json.dump(sorted(seen | {i[0] for i in items if i[0] != "error"}), open(STATE, "w"))
